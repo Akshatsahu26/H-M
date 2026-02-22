@@ -2,7 +2,7 @@ import React from "react";
 import { useForm } from "react-hook-form";
 import { useDispatch } from "react-redux";
 import { setUser } from "../feauters/AuthSlice";
-import { axiosInstance } from "../config/axiosInstance";
+import { axiosinstance } from "../config/axiosinstance";
 import { useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
 
@@ -20,7 +20,7 @@ const Login = ({ setToggle }) => {
   const onSubmit = async (data) => {
     console.log(data)
     try {
-      let res = await axiosInstance.post("auth/login", data, {
+      let res = await axiosinstance.post("auth/login", data, {
         withCredentials: true,
       })
       if(res){

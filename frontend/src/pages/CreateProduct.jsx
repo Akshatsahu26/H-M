@@ -1,6 +1,6 @@
 import React from 'react';
 import { useForm, useFieldArray } from 'react-hook-form';
-import { axiosInstance } from '../config/axiosInstance';
+import { axiosinstance } from '../config/axiosinstance';
 import { toast } from 'react-toastify';
 
 
@@ -54,7 +54,7 @@ export default function CreateProduct() {
   const onSubmit = async (data) => {
     
     try {
-      let res = await axiosInstance.post("products/create", data, {
+      let res = await axiosinstance.post("products/create", data, {
         withCredentials: true,
       })
       if(res){

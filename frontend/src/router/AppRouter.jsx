@@ -2,7 +2,7 @@ import { useDispatch } from "react-redux";
 import AuthLayout from "../layout/AuthLayout"
 import {createBrowserRouter, RouterProvider} from "react-router-dom";
 import { useEffect } from "react";
-import { axiosInstance } from "../config/axiosInstance";
+import { axiosinstance } from "../config/axiosinstance";
 import { setUser } from "../feauters/AuthSlice";
 import HomeLayout from "../layout/HomeLayout";
 import PublicRoute from "../components/PublicRoute";
@@ -17,7 +17,7 @@ const AppRouter = ()=>{
     useEffect(()=> {
         (async ()=>{
             try {
-                let res = await axiosInstance.get("auth/current-user",{
+                let res = await axiosinstance.get("auth/current-user",{
                     withCredentials: true,
                 })
                 if(res){

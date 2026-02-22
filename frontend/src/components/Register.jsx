@@ -1,7 +1,7 @@
 import axios from "axios";
 import React from "react";
 import { useForm } from "react-hook-form";
-import { axiosInstance } from "../config/axiosInstance";
+import { axiosinstance } from "../config/axiosinstance";
 import { toast } from "react-toastify";
 
 

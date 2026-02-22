@@ -25,6 +25,7 @@ export const registerController = async (req, res)=>{
         if(!newuser){
             return res.status(401).json({
                 message: "Something went wrong",
+                error,
             })
         }
 
